@@ -1,0 +1,3 @@
+Name: Swag Labs Mobile App
+appPackage: com.swaglabsmobileapp
+appActivity: com.swaglabsmobileapp.SplashActivity 
